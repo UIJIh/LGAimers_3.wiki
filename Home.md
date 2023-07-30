@@ -1,4 +1,4 @@
-# LG Aimers 3기 Phase01🌟 
+# LG Aimers 3기 Phase01
 ## 1.  
 ...
 ## 7. Deep Learning
