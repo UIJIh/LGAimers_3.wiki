@@ -1,1 +1,5 @@
-Welcome to the LGAimers_3 wiki!
+# LG Aimers 3기 Phase01
+## 1️⃣ 
+...
+## 7️⃣Deep Learning
+## 8️⃣Time Seires Optimization
