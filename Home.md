@@ -1,5 +1,5 @@
-# LG Aimers 3기 Phase01
-## 1️⃣ 
+# LG Aimers 3기 Phase01🌟 
+## 1.  
 ...
-## 7️⃣Deep Learning
-## 8️⃣Time Seires Optimization
+## 7. Deep Learning
+## 8. Time Seires Optimization
